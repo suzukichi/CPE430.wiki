@@ -2,3 +2,5 @@
 
 [Arrays with Erlang](http://erlang.org/doc/man/array.html)
 [Object Modeling with Erlang](http://docs.basho.com/riak/kv/2.2.3/developing/getting-started/erlang/object-modeling/)
+
+[User Define Types](http://erlang.org/doc/reference_manual/typespec.html#type-declarations-of-user-defined-types)
