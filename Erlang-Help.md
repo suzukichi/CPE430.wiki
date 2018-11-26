@@ -1,0 +1,4 @@
+[Hello World](http://erlang.org/faq/getting_started.html)
+
+[Arrays with Erlang](http://erlang.org/doc/man/array.html)
+[Object Modeling with Erlang](http://docs.basho.com/riak/kv/2.2.3/developing/getting-started/erlang/object-modeling/)
