@@ -5,3 +5,5 @@
 
 [User Defined Types](http://erlang.org/doc/reference_manual/typespec.html#type-declarations-of-user-defined-types)
 [record types + accessors](https://grantwinney.com/are-property-accessors-possible-in-erlang/)
+
+[The most helpful (thus far) about Data types](http://www.cis.upenn.edu/~matuszek/Concise%20Guides/Concise%20Erlang.html)
